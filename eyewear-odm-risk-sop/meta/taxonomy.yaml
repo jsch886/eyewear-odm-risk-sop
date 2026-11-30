@@ -1,0 +1,24 @@
+markets:
+  ca: "加拿大"
+  us: "美国"
+  eu: "欧盟"
+  uk: "英国"
+  asean: "东盟"
+
+risk_levels:
+  block: "阻断，不确认不能往下走"
+  warn: "风险留证、不锁单"
+
+channels:
+  optical_store: "配镜门店"
+  retail_chain: "连锁零售商"
+  outdoor_channel: "户外渠道"
+  brand_owner: "品牌商"
+  trader: "中间商"
+
+product_categories:
+  sunglasses: "太阳镜"
+  cycling_goggles: "骑行镜"
+  ski_goggles: "滑雪护目镜"
+  kids_eyewear: "儿童眼镜"
+  anti_fog_lens: "防雾涂层镜片"
