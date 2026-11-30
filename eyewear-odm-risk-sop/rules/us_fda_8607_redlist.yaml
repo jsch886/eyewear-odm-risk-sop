@@ -1,0 +1,13 @@
+id: R-US-001
+market: us
+trigger_conditions:
+  - 订单目的地为美国
+  - 产品包含太阳镜、骑行镜
+  - 客户提及FDA合规、FDA认证
+risk_level: block
+risk_description: FDA 86-07管控太阳镜镜片UVA/UVB阻隔、透光率分级、跌落冲击、易燃性；不合规会导致海关扣货、产品下架、召回。
+action_guidance:
+  - 核验产品是否满足FDA 86-07指标
+  - 要求提供FDA认可实验室出具的对应检测报告
+  - 核对镜片/产品标签透光率标识，标识与报告一致
+  - 无有效报告前禁止推进订单
